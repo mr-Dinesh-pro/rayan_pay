@@ -165,11 +165,3 @@ Open [http://localhost:3000](http://localhost:3000) (English) or [http://localho
 
 ---
 
-## Deploying to Vercel
-
-This repository is ready for zero-configuration deployment on [Vercel](https://vercel.com/):
-
-1. Import `mr-Dinesh-pro/rayan_pay` in Vercel.
-2. Keep the default **Next.js** framework preset (`npm install`, `npm run build`).
-3. No environment variables are required.
-4. All pages are statically prerendered at build time, and `next.config.ts` sets `images: { unoptimized: true }` for direct serving of the static SVG assets in `public/assets/figma/`.
